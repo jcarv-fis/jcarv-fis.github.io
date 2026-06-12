@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Jose Carvajal | Backend Developer</title>
+
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --background: #0F1729;
+      --surface: #1E293B;
+      --accent: #2563EB;
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background:
+        radial-gradient(circle at top right, rgba(37, 99, 235, 0.18), transparent 35%),
+        var(--background);
+      color: var(--text);
+      font-family: "Open Sans", sans-serif;
+    }
+
+    main {
+      width: min(760px, 100%);
+      padding: 56px 32px;
+      text-align: center;
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      border-radius: 24px;
+      background: rgba(30, 41, 59, 0.5);
+      backdrop-filter: blur(12px);
+    }
+
+    .logo {
+      width: min(220px, 55vw);
+      height: auto;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-family: "Montserrat", sans-serif;
+      font-size: clamp(2rem, 6vw, 3.2rem);
+      line-height: 1.1;
+    }
+
+    .role {
+      margin-top: 10px;
+      color: var(--accent);
+      font-family: "Montserrat", sans-serif;
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 0.22rem;
+      text-transform: uppercase;
+    }
+
+    .slogan {
+      margin-top: 30px;
+      font-size: clamp(1.1rem, 3vw, 1.45rem);
+      font-style: italic;
+    }
+
+    .divider {
+      width: 72px;
+      height: 3px;
+      margin: 26px auto;
+      border-radius: 999px;
+      background: var(--accent);
+    }
+
+    .status {
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .links {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 30px;
+      flex-wrap: wrap;
+    }
+
+    a {
+      padding: 12px 20px;
+      border: 1px solid var(--accent);
+      border-radius: 999px;
+      color: var(--text);
+      font-family: "Montserrat", sans-serif;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.2s ease;
+    }
+
+    a:hover {
+      background: var(--accent);
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <img class="logo" src="./logo.svg" alt="Logo personal de Jose Carvajal" />
+
+    <h1>Jose Carvajal</h1>
+    <p class="role">Backend Developer</p>
+
+    <p class="slogan">Where logic meets purpose</p>
+
+    <div class="divider"></div>
+
+    <p class="status">
+      Portafolio profesional en construcción.<br />
+      Próximamente: proyectos, habilidades y contacto.
+    </p>
+
+    <div class="links">
+      <a href="https://github.com/jcarv-fis" target="_blank" rel="noopener noreferrer">
+        GitHub
+      </a>
+    </div>
+  </main>
+</body>
+</html>
